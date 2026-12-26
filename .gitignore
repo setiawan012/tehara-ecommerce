@@ -1,0 +1,8 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Upload dinamis user baru (pertahankan gambar seed bawaan)
+assets/uploads/drink-*
