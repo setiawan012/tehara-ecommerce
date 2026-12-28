@@ -129,7 +129,7 @@ CREATE TABLE `order_details` (
 -- SEED DATA AWAL
 -- ============================================================
 
--- Akun Demo (Password Admin: admin123 | Password Customer: pelanggan123)
+-- Akun Demo (Password Admin & Customer: password)
 -- Hash dibuat menggunakan PHP password_hash(..., PASSWORD_DEFAULT)
 INSERT INTO `users` (`id`, `nama`, `email`, `no_hp`, `alamat`, `password`, `role`) VALUES
 (1, 'Admin Tehara', 'admin@tehara.id', '081234567890', 'Jl. Melati Raya No. 28, Bandung', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'admin'),

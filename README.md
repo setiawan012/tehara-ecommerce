@@ -1,5 +1,10 @@
 # TEHARA - Website E-Commerce Minuman Kekinian Non-Kopi
 
+- **Nama:** Anugrah Setiawan
+- **NIM:** 2511102441208
+- **Tema Proyek:** Katalog & Pemesanan UMKM
+- **Repositori GitHub:** https://github.com/setiawan012/tehara-ecommerce
+
 Website toko online kedai es teh modern dan minuman kekinian non-kopi (**Tea Series**, **Milk Series**, dan **Premium Series**) yang dibangun menggunakan **HTML5 Semantik**, **CSS3 Native (Flexbox & Grid)**, **JavaScript Vanilla**, **PHP Native (PDO)**, dan **MySQL**.
 
 ---
